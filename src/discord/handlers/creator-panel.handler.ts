@@ -321,6 +321,18 @@ async function handleButton(
     return;
   }
 
+  if (id === CustomId.showPlaceholders) {
+    await interaction.reply(
+      messagePanelReply(
+        t,
+        t('panel.settings.placeholdersTitle'),
+        t('panel.settings.placeholdersBody'),
+        false,
+      ),
+    );
+    return;
+  }
+
   const editTemplateChannelId = parseEditTemplateChannelId(id);
   if (editTemplateChannelId !== undefined) {
     const template =

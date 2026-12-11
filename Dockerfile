@@ -1,5 +1,5 @@
 # https://hub.docker.com/r/oven/bun
-FROM oven/bun:1.3.10-alpine
+FROM oven/bun:1.4.5-alpine
 
 WORKDIR /app
 

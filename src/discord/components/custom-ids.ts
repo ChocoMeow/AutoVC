@@ -16,6 +16,7 @@ export const CustomId = {
   modalTemplateCreator: (channelId: string) => `${PREFIX}mt:${channelId}`,
   editTemplateGuild: `${PREFIX}et:g`,
   editTemplateCreator: (channelId: string) => `${PREFIX}et:${channelId}`,
+  showPlaceholders: `${PREFIX}ph`,
   editModLogTemplate: (event: ModLogEvent) => `${PREFIX}eml:${event}`,
   modalModLogTemplate: (event: ModLogEvent) => `${PREFIX}mml2:${MOD_LOG_MODAL_SUFFIX[event]}`,
   editGreeting: (scopeKey: string) => `${PREFIX}eg:${scopeKey}`,

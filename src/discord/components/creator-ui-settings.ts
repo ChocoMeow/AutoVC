@@ -403,6 +403,10 @@ function buildBehaviorPage(t: Translator, opts: SettingsPanelOpts): ContainerBui
           .setCustomId(templateButtonId)
           .setLabel(t('panel.settings.editTemplate'))
           .setStyle(ButtonStyle.Primary),
+        new ButtonBuilder()
+          .setCustomId(CustomId.showPlaceholders)
+          .setLabel(t('panel.settings.showPlaceholders'))
+          .setStyle(ButtonStyle.Secondary),
       ),
     );
 
@@ -426,6 +430,10 @@ function buildChatPage(t: Translator, opts: SettingsPanelOpts): ContainerBuilder
         new ButtonBuilder()
           .setCustomId(CustomId.editGreeting(sk))
           .setLabel(t('panel.settings.editGreeting'))
+          .setStyle(ButtonStyle.Secondary),
+        new ButtonBuilder()
+          .setCustomId(CustomId.showPlaceholders)
+          .setLabel(t('panel.settings.showPlaceholders'))
           .setStyle(ButtonStyle.Secondary),
       ),
     );
@@ -498,6 +506,10 @@ function buildModLogPage(t: Translator, opts: SettingsPanelOpts): ContainerBuild
         new ButtonBuilder()
           .setCustomId(CustomId.editModLogTemplate('leave'))
           .setLabel(t('panel.settings.modLogEditLeave'))
+          .setStyle(ButtonStyle.Secondary),
+        new ButtonBuilder()
+          .setCustomId(CustomId.showPlaceholders)
+          .setLabel(t('panel.settings.showPlaceholders'))
           .setStyle(ButtonStyle.Secondary),
       ),
     );

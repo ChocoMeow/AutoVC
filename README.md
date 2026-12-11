@@ -44,7 +44,7 @@ Member leaves (channel empty)      →  After a short delay, channel is deleted
 
 | Tool | Version |
 |------|---------|
-| [Bun](https://bun.sh) | 1.3.10 |
+| [Bun](https://bun.sh) | 1.4.5 |
 | [Supabase](https://supabase.com) account | Free tier is fine |
 | Discord server | You need **Manage Server** to configure the bot |
 
@@ -74,7 +74,7 @@ Member leaves (channel empty)      →  After a short delay, channel is deleted
 
 ## Install Bun
 
-Install [Bun](https://bun.sh) **1.3.10** from the official site, then verify with `bun --version`.
+Install [Bun](https://bun.sh) **1.4.5** from the official site, then verify with `bun --version`.
 
 ---
 
@@ -376,7 +376,7 @@ Tune in `recovery` in `config.json`.
 
 ## Docker
 
-Build and run with the official [Bun 1.3.10 image](https://hub.docker.com/r/oven/bun/tags) (`oven/bun:1.3.10-alpine`):
+Build and run with the official [Bun 1.4.5 image](https://hub.docker.com/r/oven/bun/tags) (`oven/bun:1.4.5-alpine`):
 
 ```bash
 docker build -t autovc .
